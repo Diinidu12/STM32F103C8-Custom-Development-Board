@@ -20,3 +20,9 @@ This project was developed as a practical exercise to improve PCB design skills,
 **Design Tool:** KiCad
 
 **Project Type:** Custom Embedded Development Board
+
+**Improvement Needs:**
+
+Make oscilator to mcu pin closer and clean.
+
+Make power lines more straight and clean
